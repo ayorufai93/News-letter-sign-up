@@ -1,0 +1,287 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color:  hsl(234, 29%, 20%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('assets/fonts/Roboto-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+.container{
+    background-color:hsl(0, 0%, 100%) ;
+    width: 600px;
+    height: 400px;
+    margin-top: 600px;
+    border-radius: 15px;
+    font-family: 'Roboto', sans-serif;
+    position: fixed;
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: -300px;
+    gap: -3px;
+}
+.sign-up{
+    width: 250px;
+    margin-left: 330px;
+    margin-top: 13px;
+}
+h1{
+    margin-top: -330px;
+    margin-left: 8%;
+    color: hsl(234, 29%, 20%) ;
+}
+.manager{
+    font-size: 11px;
+    margin-top: 10px;
+    width: 250px;
+    margin-left: 8%;
+    color: hsl(235, 18%, 26%);
+}
+.update img{
+    width: 10px;
+}
+.update span{
+     color: hsl(235, 18%, 26%); 
+     font-size: 11px;
+     margin-left: 8px;
+     color: hsl(235, 18%, 26%) ;
+}
+.update{
+    margin-left: 8%;
+    margin-top: 20px;
+    width: 240px;
+}
+.email{
+    margin-top: 30px;
+    margin-left: 8%;
+    display: flex;
+  flex-direction: column;
+  
+}
+input{
+    width: 250px;
+    height: 35px;
+    border-radius: 5px;
+    border-width: 1px;
+     border: 1px solid  hsl(0, 0%,58%);
+    cursor: pointer;
+}
+label{
+  font-size: 10px;
+  color:  hsl(235, 18%, 26%);
+  margin-left: -180px;
+
+}
+.submit{
+  margin-top: 20px;
+  margin-left: 10px;
+  padding: 8px;
+  width: 250px;
+  background-color:  hsl(234, 29%, 20%);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 10px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+}
+.submit:hover{
+    background-color: hsl(4, 100%, 67%) ;
+}
+.thanks{
+    width: 330px;
+    height: 310px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 600px;
+    position: absolute;
+    border-radius: 20px;
+    opacity: 0;
+    transition: opacity .75s ease;
+    font-family: 'Roboto', sans-serif;
+}
+.thanks.show{
+    opacity: 1;
+}
+.success{
+    width: 40px;
+    margin-left: 40px;
+    margin-top: 50px;
+}
+.subscribe{
+    margin-top: 20px;
+    margin-left:40px ;
+}
+.confirm-email{
+    font-size: 10px;
+    margin-top: 10px;
+    margin-left: 42px;
+    color:  hsl(235, 18%, 26%);
+    width: 250px;
+}
+.confirm-email span{
+    color:  hsl(234, 29%, 20%);
+    font-weight: bold;
+}
+#error{
+    color: red;
+    font-size: 8px;
+    font-weight: 400;
+    margin-left: 25%;
+    position: absolute;
+    top: 60%;
+    display: none;
+}
+.dismiss{
+    background-color:  hsl(234, 29%, 20%) ;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    width: 250px;
+    margin-top: 20px;
+    border: none;
+    padding: 8px;
+    margin-left: 40px;
+    color: white;
+    border-radius: 5px;
+}
+.dismiss:hover{
+    background-color:hsl(4, 100%, 67%) ;
+}
+ 
+@media (max-width:600px){
+    *{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: hidden;
+    background-color: white;
+    
+}
+.container{
+    background-color:hsl(0, 0%, 100%) ;
+    width: 600px;
+    height: 1500px;
+    margin-top: 530px;
+    border-radius: 15px;
+    font-family: 'Roboto', sans-serif;
+    
+}
+.content{
+    margin-top: 80%;
+}
+.main{
+    margin-top: 350px;
+    margin-left: 30px;
+}
+.content .sign-up{
+    /*width: 350px;*/
+    margin-top: 0%;
+    width: 600px;
+    height: 350px;
+    margin-left: 0%;
+    margin-right: 0%;
+    object-fit: cover;
+    border-radius: 30px;
+    
+}
+h1{
+  font-size: 50px;
+}
+.manager{
+    font-size: 20px;
+    width: 500px;
+}
+.update img{
+    width: 25px;
+}
+.update span{
+    font-size:20px;
+    gap: 20px;
+}
+.update{
+    margin-left: 7%;
+    margin-top: 30px;
+    width: 450px;
+    line-height: 30px;
+}
+
+label{
+    font-size: 16px;
+    margin-left: -160px;
+    color:  black;
+    font-weight: 500;
+}
+input{
+    width: 450px;
+    height: 70px;
+    border-radius: 5px;
+    margin-right: -180px;
+    font-size: 20px;
+}
+.submit{
+    width: 450px;
+    margin-left: 21%;
+    height: 70px;
+    font-size: 20px;
+}
+.email{
+    margin-top: 40px;
+}
+#error{
+    top: 76.5%;
+    font-size: 16px;
+    margin-left: 600px;
+    width: 300px;
+}
+form{
+   gap: 12px;  
+}
+.thanks{
+    background-color: white;
+    margin-left: -40px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 800px;
+}
+.confirm-email{
+    font-size: 30px;
+    width: 400px;
+    margin-left: 0%;
+    margin-top: 20px;
+}
+.success{
+    width: 80px;
+    margin-left: 0%;
+}
+.dismiss{
+    width: 400px;
+    margin-top: 150px;
+    height: 250px;
+    font-size: 30px;
+    margin-left: 0%;
+}
+.subscribe{
+    margin-left: 0%;
+}
+
+}

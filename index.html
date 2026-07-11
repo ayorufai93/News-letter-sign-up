@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Newsletter sign-up</title>
+</head>
+<body>
+<div class="container">
+<div class="content">
+<img class="sign-up" src="/assets/images/illustration-sign-up-desktop.svg" alt="sign-up image">
+<div class="main">
+<h1>Stay updated!</h1>
+<p class="manager">Join 60,000+ product managers recieving monthly updates on:</p>
+<div class="update">
+<img src="/assets/images/icon-list.svg"> <span>Product discovery and building what matters</span>
+<img src="/assets/images/icon-list.svg"> <span>Measuring to ensure updates are a success</span>
+<img src="/assets/images/icon-list.svg"> <span>And much more!</span>
+</div>
+<div class="email">
+  <form id="emailForm" novalidate>
+<label>Email address</label>
+ <span id="error">Valid email required</span>
+<input type="email" id="email" placeholder="email@company.com">
+<button  class="submit" type="submit">subscribe to monthly news letter</button>
+  </form>
+</div>
+</div>
+</div>
+</div>
+<div class="thanks">
+<img class="success" src="/assets/images/icon-success.svg">
+<h1 class="subscribe">Thanks for subscribing!</h1>
+<p class="confirm-email">A confirmation email has been sent to 
+ <span>ash@loremcompany.com</span> 
+  Please open it and click the button inside to confirm your subscribtion.</p>
+<button  class="dismiss" type="reset">Dismiss message</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
